@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "id": "workday:stryker:/job/Selzach-Switzerland/Applications-Engineering-Intern_R579108",
+    "source": "workday",
+    "company": "Stryker",
+    "title": "Applications Engineering Intern",
+    "location": "Selzach, Switzerland",
+    "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Selzach-Switzerland/Applications-Engineering-Intern_R579108",
+    "updated_at": "2026-12-11T00:04:46.650953+00:00",
+    "department": "",
+    "category": "biotech"
+  },
+  {
+    "id": "workday:stryker:/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
+    "source": "workday",
+    "company": "Stryker",
+    "title": "R&D Engineering Intern",
+    "location": "Tempe, Arizona",
+    "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
+    "updated_at": "2026-12-11T00:04:46.650988+00:00",
+    "department": "",
+    "category": "biotech"
+  },
+  {
+    "id": "workday:stryker:/job/Selzach-Switzerland/Project-Engineering-Intern--m-w-d-_R579107",
+    "source": "workday",
+    "company": "Stryker",
+    "title": "Project Engineering Intern (m/w/d)",
+    "location": "Selzach, Switzerland",
+    "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Selzach-Switzerland/Project-Engineering-Intern--m-w-d-_R579107",
+    "updated_at": "2026-12-11T00:04:46.651001+00:00",
+    "department": "",
+    "category": "biotech"
+  },
+  {
+    "id": "workday:stryker:/job/Tempe-Arizona/Summer-2027-Internship---Mechanical-Engineering---Arizona_R572599",
+    "source": "workday",
+    "company": "Stryker",
+    "title": "Summer 2027 Internship - Mechanical Engineering - Arizona",
+    "location": "Tempe, Arizona",
+    "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Tempe-Arizona/Summer-2027-Internship---Mechanical-Engineering---Arizona_R572599",
+    "updated_at": "2026-12-11T00:04:48.390194+00:00",
+    "department": "",
+    "category": "biotech"
+  },
+  {
+    "id": "workday:stryker:/job/Portage-Michigan/Product-Interaction-Design-Intern---Portage--MI_R572833",
+    "source": "workday",
+    "company": "Stryker",
+    "title": "Summer 2027 Intern - Industrial Design, User Experience - Michigan",
+    "location": "Portage, Michigan",
+    "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Portage-Michigan/Product-Interaction-Design-Intern---Portage--MI_R572833",
+    "updated_at": "2026-12-11T00:04:48.390219+00:00",
+    "department": "",
+    "category": "biotech"
+  }
+]
